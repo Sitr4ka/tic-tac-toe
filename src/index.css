@@ -8,6 +8,6 @@
 
 @layer components {
     .board-card {
-        @apply rounded-sm border border-blue-900 w-32 h-32
+        @apply rounded-md border bg-cyan-900 w-32 h-32
     }
 }
