@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+    body {
+        @apply bg-cyan-800
+    }
+}
+
+@layer components {
+    .board-card {
+        @apply rounded-sm border border-blue-900 w-32 h-32
+    }
+}
